@@ -1,27 +1,137 @@
-.hoodie {
+.snowfall {
     width: 12vw;
-    height: 14vw;
-    margin-left: 1.5vw;
+    height: 18vw;
+    margin-left: -1.vw;
     transition: all 0.8s ease;
-    background: url(https://glogangworldwide.com/cdn/shop/files/GLORY-THORN-FULLZIP-HOODIE-01.jpg?v=1742327698&width=1946);
+    background-size: 14vw;
+    background-position: left;
+    border:none;
+}
+.breakingbad {
+    width: 12vw;
+    height: 18vw;
+    margin-left: -1.vw;
+    transition: all 0.8s ease;
     background-size: 14vw;
     background-position: center;
     border:none;
 }
-.hoodie:hover {
-    width: 14vw;
-    height: 16vw;
-    background: url(https://glogangworldwide.com/cdn/shop/files/GLORY-THORN-FULLZIP-HOODIE-02.jpg?v=1742327698&width=1946);
-    background-size: 16vw;
-    background-position: center;
-}
-.black {
+.strangerthings {
     width: 12vw;
-    height: 14vw;
-    margin-left: 1.5vw;
-    background: url(https://glogangofficials.com/wp-content/uploads/2024/07/Glory-Olympics-Hoodie-Black.png);
+    height: 18vw;
+    margin-left: -1.vw;
+    transition: all 0.8s ease;
     background-size: 14vw;
     background-position: center;
+    border:none;
+}
+.peakyblinders {
+width: 12vw;
+    height: 18vw;
+    margin-left: -1.vw;
     transition: all 0.8s ease;
-    border: none;
+    background-size: 14vw;
+    background-position: center;
+    border:none;
+}
+
+.shameless {
+   width: 12vw;
+    height: 18vw;
+    margin-left: -1.vw;
+    transition: all 0.8s ease;
+    background-size: 14vw;
+    background-position: center;
+    border:none;
+}
+.uspeh {
+    width: 12vw;
+    height: 18vw;
+    margin-left: -1.vw;
+    transition: all 0.8s ease;
+    background-size: 14vw;
+    background-position: center;
+    border:none;
+}
+
+.papa {
+    width: 12vw;
+    height: 18vw;
+    margin-left: -1.vw;
+    transition: all 0.8s ease;
+    background-size: 14vw;
+    background-position: center;
+    border:none;
+}
+.maik {
+    width: 12vw;
+    height: 18vw;
+    margin-left: -1.vw;
+    transition: all 0.8s ease;
+    background-size: 14vw;
+    background-position: center;
+    border:none;
+}
+.sun {
+    width: 12vw;
+    height: 18vw;
+    margin-left: -1.vw;
+    transition: all 0.8s ease;
+    background-size: 14vw;
+    background-position: center;
+    border:none;
+}
+.ez {
+    width: 12vw;
+    height: 18vw;
+    margin-left: -1.vw;
+    transition: all 0.8s ease;
+    background-size: 14vw;
+    background-position: center;
+    border:none;
+}
+.dota2 {
+ width: 12vw;
+    height: 18vw;
+    margin-left: -1.vw;
+    transition: all 0.8s ease;
+    background-size: 14vw;
+    background-position: center;
+    border:none;
+}
+.csgo {
+    width: 12vw;
+    height: 18vw;
+    margin-left: -1.vw;
+    transition: all 0.8s ease;
+    background-size: 14vw;
+    background-position: center;
+    border:none;
+}
+.pubg {
+    width: 12vw;
+    height: 18vw;
+    margin-left: -1.vw;
+    transition: all 0.8s ease;
+    background-size: 14vw;
+    background-position: center;
+    border:none;
+}
+.mirtankov {
+    width: 12vw;
+    height: 18vw;
+    margin-left: -1.vw;
+    transition: all 0.8s ease;
+    background-size: 14vw;
+    background-position: center;
+    border:none;
+}
+.rocket {
+    width: 12vw;
+    height: 18vw;
+    margin-left: -1.vw;
+    transition: all 0.8s ease;
+    background-size: 14vw;
+    background-position: center;
+    border:none;
 }
