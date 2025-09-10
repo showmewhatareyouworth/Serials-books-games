@@ -1,0 +1,27 @@
+.hoodie {
+    width: 12vw;
+    height: 14vw;
+    margin-left: 1.5vw;
+    transition: all 0.8s ease;
+    background: url(https://glogangworldwide.com/cdn/shop/files/GLORY-THORN-FULLZIP-HOODIE-01.jpg?v=1742327698&width=1946);
+    background-size: 14vw;
+    background-position: center;
+    border:none;
+}
+.hoodie:hover {
+    width: 14vw;
+    height: 16vw;
+    background: url(https://glogangworldwide.com/cdn/shop/files/GLORY-THORN-FULLZIP-HOODIE-02.jpg?v=1742327698&width=1946);
+    background-size: 16vw;
+    background-position: center;
+}
+.black {
+    width: 12vw;
+    height: 14vw;
+    margin-left: 1.5vw;
+    background: url(https://glogangofficials.com/wp-content/uploads/2024/07/Glory-Olympics-Hoodie-Black.png);
+    background-size: 14vw;
+    background-position: center;
+    transition: all 0.8s ease;
+    border: none;
+}

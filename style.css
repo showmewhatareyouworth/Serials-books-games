@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    max-width: 100%;
+    font-family: Arial, sans-serif;
+    background-color: rgb(255, 255, 255);
+    padding-top: 80px;
+  
+  }
+  
+  header {
+    padding: 40px;
+    text-align: center;
+    background: #000000;
+    color: rgb(255, 255, 255);
+    font-size: px;
+    margin-top: -5vw;
+
+  }
+  .back {
+    background-position: center;
+    background-size: auto;
+    margin-top: -1vw;
+    width: 100%;
+    overflow: hidden;
+  }
+  
+  .banner-img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  
+  .category {
+    margin-top: 2vw;
+    text-align: center;
+    font-family: "Russo One", sans-serif;
+    color: rgb(0, 0, 0);
+    
+  }
+
+  .product-card {
+    color: black;
+  }
+
+ 
